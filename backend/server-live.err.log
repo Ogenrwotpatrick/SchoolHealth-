@@ -1,0 +1,3 @@
+Password recovery SMS is disabled until AT_USERNAME and AT_API_KEY are set in backend/.env.
+Password recovery SMS is disabled until AT_USERNAME and AT_API_KEY are set in backend/.env.
+ERROR: Port 8084 is already in use. Stop the other process using it, or set PORT in .env and restart.
