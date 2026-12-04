@@ -1,0 +1,18 @@
+{
+  "name": "schoolhealth",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node scripts/ensure-port-free.js --backend --mobile && node scripts/ensure-mysql.js && concurrently --kill-others-on-fail=false --names backend,mobile \"npm --prefix backend start\" \"npm --prefix mobile start -- --clear --port 8083\"",
+    "dev": "node scripts/ensure-port-free.js --backend --mobile && node scripts/ensure-mysql.js && concurrently --kill-others-on-fail=false --names backend,mobile \"npm --prefix backend start\" \"npm --prefix mobile start -- --clear --port 8083\"",
+    "backend": "node scripts/ensure-port-free.js --backend && node scripts/ensure-mysql.js && npm --prefix backend start",
+    "mobile": "node scripts/ensure-port-free.js --mobile && npm --prefix mobile start -- --clear --port 8083",
+    "web": "node scripts/ensure-port-free.js && npm --prefix mobile run web -- --offline",
+    "mobile:web": "npm --prefix mobile run web",
+    "mobile:android": "npm --prefix mobile run android",
+    "mobile:ios": "npm --prefix mobile run ios"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.6"
+  }
+}

@@ -1,0 +1,18 @@
+export const NURSE_ACTIONS = [
+  { key: 'visit', label: 'New Visit', icon: 'stethoscope', route: 'NewVisit' },
+  { key: 'notify', label: 'Notify Parent', icon: 'message-text-outline', route: 'NotifyParent' },
+  { key: 'referral', label: 'Referrals', icon: 'hospital-building', route: 'Referrals' },
+  { key: 'immunisation', label: 'Immunisations', icon: 'needle', route: 'Immunisations' },
+  { key: 'medical_exam', label: 'Medical Exams', icon: 'clipboard-pulse-outline', route: 'MedicalExams' },
+  { key: 'medicine_stock', label: 'Medicine Stock', icon: 'package-variant-closed', route: 'MedicineStock' },
+  { key: 'emergency_contact', label: 'Emergency Contacts', icon: 'phone-alert-outline', route: 'EmergencyContacts' },
+  { key: 'close_stay', label: 'Close Sick Bay', icon: 'door-open', route: 'CloseStay' },
+  { key: 'give_treatment', label: 'Give Treatment', icon: 'medical-bag', route: 'GiveTreatment' },
+  { key: 'first_aid', label: 'First Aid', icon: 'bandage', route: 'FirstAid' },
+  { key: 'find_learner', label: 'Find Learner', icon: 'account-search', route: 'FindLearner' },
+  { key: 'contact_check', label: 'Contact Check', icon: 'phone-check', route: 'ContactCheck' },
+  { key: 'follow_up', label: 'Follow Up', icon: 'calendar-check', route: 'FollowUps' },
+  { key: 'stock_request', label: 'Stock Request', icon: 'package-variant', route: 'StockRequest' },
+  { key: 'boarder_history', label: 'Boarder History', icon: 'history', route: 'BoarderHistory' },
+  { key: 'update_stay', label: 'Update Stay', icon: 'stethoscope', route: 'UpdateStay' },
+];

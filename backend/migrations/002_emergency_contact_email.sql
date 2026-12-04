@@ -1,0 +1,2 @@
+ALTER TABLE emergency_contacts
+  ADD COLUMN IF NOT EXISTS email VARCHAR(254) NULL AFTER phone;
